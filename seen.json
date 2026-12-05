@@ -1,11 +1,11 @@
 {
   "homezone": {
-    "https://homezone.al/it/property/rent/vlore/bulevardi-ismail-qemali-310742": "€500 · 2 camere · 2 bagni",
     "https://homezone.al/it/property/rent/vlore/albano-romina-336405": "€750 · 2 camere · 2 bagni",
-    "https://homezone.al/it/property/rent/vlore/rruga-cameria-304149": "€500 · 2 camere · 2 bagni"
+    "https://homezone.al/it/property/rent/vlore/rruga-sazani-270554": "€500 · 2 camere · 2 bagni",
+    "https://homezone.al/it/property/rent/vlore/rruga-cajupi-258709": "€600 · 2 camere · 2 bagni"
   },
   "_meta": {
-    "last_run": "2026-12-04T15:31:25Z",
+    "last_run": "2026-12-05T15:59:53Z",
     "site_labels": {
       "homezone": "Homezone.al"
     }
