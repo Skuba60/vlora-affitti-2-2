@@ -1,10 +1,11 @@
 {
   "homezone": {
+    "https://homezone.al/it/property/rent/vlore/rruga-sadik-zotaj-341357": "€450 · 2 camere · 2 bagni",
     "https://homezone.al/it/property/rent/vlore/albano-romina-336405": "€750 · 2 camere · 2 bagni",
-    "https://homezone.al/it/property/rent/vlore/prane-shkolles-ismail-qemali-319665": "€500 · 2 camere · 2 bagni"
+    "https://homezone.al/it/property/rent/vlore/rruga-lef-sallata-220701": "€300 · 2 camere · 2 bagni"
   },
   "_meta": {
-    "last_run": "2026-12-06T16:01:31Z",
+    "last_run": "2026-12-07T20:21:55Z",
     "site_labels": {
       "homezone": "Homezone.al"
     }
