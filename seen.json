@@ -1,10 +1,9 @@
 {
   "homezone": {
-    "https://homezone.al/it/property/rent/vlore/rruga-sazani-270554": "€500 · 2 camere · 2 bagni",
-    "https://homezone.al/it/property/rent/vlore/rruga-cajupi-258709": "€600 · 2 camere · 2 bagni"
+    "https://homezone.al/it/property/rent/vlore/prane-kfc-se-271998": "€600 · 2 camere · 2 bagni"
   },
   "_meta": {
-    "last_run": "2026-12-08T19:12:07Z",
+    "last_run": "2026-12-09T21:54:02Z",
     "site_labels": {
       "homezone": "Homezone.al"
     }
