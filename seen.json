@@ -1,7 +1,10 @@
 {
-  "homezone": {},
+  "homezone": {
+    "https://homezone.al/it/property/rent/vlore/rr-hasan-kushta-341879": "LEK 50,000 · 2 camere · 2 bagni",
+    "https://homezone.al/it/property/rent/vlore/rruga-cajupi-258709": "€600 · 2 camere · 2 bagni"
+  },
   "_meta": {
-    "last_run": "2026-12-27T14:06:52Z",
+    "last_run": "2026-12-28T17:23:27Z",
     "site_labels": {
       "homezone": "Homezone.al"
     }
